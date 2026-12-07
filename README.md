@@ -76,9 +76,9 @@
 ### 8. iPhone 17 Pro Max - 2048 GB (Cosmic Orange) ✅
 * **Дата покупки:** `22.05.2026`
 * **Полноценный переход (основа):** `15.06.2026 - настоящее время`
-<img width="600" height="600" alt="17-pro-max-1" src="https://github.com/user-attachments/assets/fb7d91da-f085-4710-9469-510942f1db6e" />
+<img width="700" height="700" alt="17-pro-max-1" src="https://github.com/user-attachments/assets/fb7d91da-f085-4710-9469-510942f1db6e" />
  
-<img width="600" height="600" alt="17-pro-max-2" src="https://github.com/user-attachments/assets/71cb45a9-b8b7-45d9-b18a-4df313b0dc2c" />
+<img width="700" height="700" alt="17-pro-max-2" src="https://github.com/user-attachments/assets/71cb45a9-b8b7-45d9-b18a-4df313b0dc2c" />
 
 
 * **История:** Ура и чистая радость! Дерзкий оранжевый цвет, три топовые камеры и колоссальные **2 ТБ памяти**. Отдельный козырь - версия **только с eSIM**, за счет отсутствия физического лотка сим-карты внутри стоит увеличенный аккумулятор на **5088 мАч**. Автономность феноменальная, кайфую от телефона каждый день.
