@@ -20,8 +20,9 @@
 
 ### 2. iPhone 11 Pro - 256 GB (Midnight Green)
 * **Период владения:** `24.05.2020 — 11.11.2022` *(более 2 лет)*
-<img width="538" height="710" alt="11-pro-1" src="https://github.com/user-attachments/assets/bb57ec96-ef8e-42f2-914b-ebff137305ee" />
-<img width="500" height="600" alt="11-pro-2" src="https://github.com/user-attachments/assets/b3d406dc-b296-4cf9-bffa-c48525cde732" />
+<img width="368" height="701" alt="11-pro-3" src="https://github.com/user-attachments/assets/ce582199-31f4-4a47-b7d2-2918083367b5" />
+
+<img width="600" height="700" alt="11-pro-2" src="https://github.com/user-attachments/assets/b3d406dc-b296-4cf9-bffa-c48525cde732" />
 
 
 * **История:** Долгожданная мечта и максимальный вау-эффект от перехода на новый дизайн. Матовое стекло, культовый зеленый цвет и тот самый блок с тремя камерами. Верно прослужил больше двух лет и подарил море эмоций.
@@ -38,8 +39,9 @@
 
 ### 4. iPhone 12 Pro Max - 256 GB (Pacific Blue)
 * **Период владения:** `24.03.2023 — 08.03.2024`
-<img width="600" height="830" alt="12-pro-max-1" src="https://github.com/user-attachments/assets/3cfc3802-05f4-45f4-99fb-b63f2dbef5bb" />
-<img width="600" height="830" alt="12-pro-max-2" src="https://github.com/user-attachments/assets/e689d35b-1565-435c-8d17-ebf08589c3b9" />
+<img width="470" height="630" alt="12-pro-max-1" src="https://github.com/user-attachments/assets/3cfc3802-05f4-45f4-99fb-b63f2dbef5bb" />
+
+<img width="470" height="600" alt="12-pro-max-2" src="https://github.com/user-attachments/assets/e689d35b-1565-435c-8d17-ebf08589c3b9" />
 
 
 * **История:** Вынужденный переход и «финансовые шахматы». Надежный аппарат в классическом корпусе с плоскими гранями, который достойно выручил в нужный период.
@@ -74,8 +76,9 @@
 ### 8. iPhone 17 Pro Max - 2048 GB (Cosmic Orange) ✅
 * **Дата покупки:** `22.05.2026`
 * **Полноценный переход (основа):** `15.06.2026 - настоящее время`
-<img width="750" height="750" alt="17-pro-max-1" src="https://github.com/user-attachments/assets/fb7d91da-f085-4710-9469-510942f1db6e" />
-<img width="750" height="750" alt="17-pro-max-2" src="https://github.com/user-attachments/assets/71cb45a9-b8b7-45d9-b18a-4df313b0dc2c" />
+<img width="600" height="600" alt="17-pro-max-1" src="https://github.com/user-attachments/assets/fb7d91da-f085-4710-9469-510942f1db6e" />
+ 
+<img width="600" height="600" alt="17-pro-max-2" src="https://github.com/user-attachments/assets/71cb45a9-b8b7-45d9-b18a-4df313b0dc2c" />
 
 
 * **История:** Ура и чистая радость! Дерзкий оранжевый цвет, три топовые камеры и колоссальные **2 ТБ памяти**. Отдельный козырь - версия **только с eSIM**, за счет отсутствия физического лотка сим-карты внутри стоит увеличенный аккумулятор на **5088 мАч**. Автономность феноменальная, кайфую от телефона каждый день.
