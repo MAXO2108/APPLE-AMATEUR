@@ -1,4 +1,5 @@
 # APPLE-AMATEUR
+# Ссылка на телеграм-канал https://t.me/MAXO_AMATEUR_TECHNHOLODIES
 
 ---
 
